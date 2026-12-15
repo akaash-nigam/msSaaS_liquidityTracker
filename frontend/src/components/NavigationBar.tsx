@@ -43,18 +43,23 @@ export default function NavigationBar() {
   }
 
   return (
-    <header className="border-b border-white/5 bg-[#0a0a1a] sticky top-0 z-50">
+    <header className="border-b border-white/5 bg-background/85 backdrop-blur-md sticky top-0 z-50">
       <div className="mx-auto max-w-7xl px-6 py-3">
         <div className="flex items-center justify-between">
           {/* Left: title + nav */}
           <div className="flex items-center gap-6">
-            <div>
-              <h1 className="text-lg font-bold text-white tracking-tight">
-                Global Liquidity Tracker
-              </h1>
-              <p className="text-[10px] text-slate-500">
-                Powered by FRED &middot; Michael Howell Framework
-              </p>
+            <div className="flex items-center gap-2.5">
+              <span className="relative flex h-7 w-7 items-center justify-center rounded-lg bg-accent/15 ring-1 ring-accent/30">
+                <span className="h-3 w-3 rounded-sm bg-accent-bright" />
+              </span>
+              <div>
+                <h1 className="font-display text-lg font-bold text-white tracking-tight leading-none">
+                  Global Liquidity Tracker
+                </h1>
+                <p className="mt-0.5 text-[10px] text-slate-500">
+                  FRED data &middot; Michael Howell framework
+                </p>
+              </div>
             </div>
 
             {/* Desktop nav */}
@@ -70,7 +75,7 @@ export default function NavigationBar() {
                     href={item.href}
                     className={`px-3 py-1.5 text-xs font-medium rounded-lg transition-colors ${
                       isActive
-                        ? "bg-emerald-500/10 text-emerald-400 border border-emerald-500/20"
+                        ? "bg-accent/10 text-accent-bright border border-accent/25"
                         : "text-slate-400 hover:text-white hover:bg-slate-800"
                     }`}
                   >
@@ -114,7 +119,7 @@ export default function NavigationBar() {
                 {refreshStatus.message}
               </span>
             )}
-            <span className="inline-block h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
+            <span className="inline-block h-2 w-2 rounded-full bg-accent-bright animate-pulse" />
             <span className="text-xs text-slate-500">Live</span>
 
             {/* Mobile menu button */}
@@ -148,7 +153,7 @@ export default function NavigationBar() {
                   onClick={() => setMobileOpen(false)}
                   className={`px-3 py-1.5 text-xs font-medium rounded-lg transition-colors ${
                     isActive
-                      ? "bg-emerald-500/10 text-emerald-400 border border-emerald-500/20"
+                      ? "bg-accent/10 text-accent-bright border border-accent/25"
                       : "text-slate-400 hover:text-white hover:bg-slate-800"
                   }`}
                 >

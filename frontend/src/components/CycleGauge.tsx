@@ -71,7 +71,7 @@ export default function CycleGauge() {
         </div>
         <div className="h-1.5 rounded-full bg-slate-800 overflow-hidden">
           <div
-            className="h-full bg-gradient-to-r from-blue-500 to-emerald-500 rounded-full transition-all duration-500"
+            className="h-full bg-accent rounded-full transition-all duration-500"
             style={{ width: `${data.phase_pct}%` }}
           />
         </div>

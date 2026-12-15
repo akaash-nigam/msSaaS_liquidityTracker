@@ -41,7 +41,7 @@ export default function GliChart() {
               onClick={() => setTimeframe(tf)}
               className={`px-3 py-1 text-xs font-medium rounded-md transition-colors ${
                 timeframe === tf
-                  ? "bg-blue-600 text-white"
+                  ? "bg-accent text-slate-950"
                   : "text-slate-400 hover:text-white hover:bg-slate-800"
               }`}
             >
@@ -57,8 +57,8 @@ export default function GliChart() {
             <AreaChart data={data}>
               <defs>
                 <linearGradient id="gliGradient" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="5%" stopColor="#3b82f6" stopOpacity={0.3} />
-                  <stop offset="95%" stopColor="#3b82f6" stopOpacity={0} />
+                  <stop offset="5%" stopColor="#2dd4bf" stopOpacity={0.3} />
+                  <stop offset="95%" stopColor="#2dd4bf" stopOpacity={0} />
                 </linearGradient>
               </defs>
               <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" />
@@ -89,7 +89,7 @@ export default function GliChart() {
               <Area
                 type="monotone"
                 dataKey="value"
-                stroke="#3b82f6"
+                stroke="#2dd4bf"
                 strokeWidth={2}
                 fill="url(#gliGradient)"
               />
